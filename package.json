@@ -11,7 +11,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@aws-sdk/client-sso-oidc": "^3.965.0",
+    "@aws-sdk/client-sso-oidc": "^3.987.0",
     "dotenv": "^16.4.5"
   }
 }
